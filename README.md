@@ -2,7 +2,7 @@
 Hi! I'm **Pol Pujol**, a 22-year-old **Computer Engineer** from Reus, Spain.
 Passionate about **Artificial Intelligence, Machine Learning, and Cybersecurity**, I love exploring new technologies and building practical projects.
 
-Currently preparing to start my **Master's in Cybersecurity & AI** at Rovira i Virgili University (URV). Always eager to **learn, collaborate, and contribute to innovative tech projects**.
+Currently studying a **Master's in Cybersecurity & AI** at Rovira i Virgili University (URV). Always eager to **learn, collaborate, and contribute to innovative tech projects**.
 
 ---
 
